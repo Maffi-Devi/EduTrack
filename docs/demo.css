@@ -1,0 +1,25 @@
+/* Extra styles for the GitHub Pages demo (on top of the app's own style.css) */
+body.auth-view{flex-direction:column;justify-content:flex-start;}
+body.auth-view .container{flex:1;align-items:center;padding:30px 16px;}
+.demo-bar{width:100%;background:#0b1020;color:#cbd5e1;font-size:13px;padding:9px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:center;text-align:center;}
+.demo-bar b{color:#fff;}
+.demo-bar a,.demo-bar button{color:#a5b4fc;text-decoration:none;font-weight:600;background:none;border:none;font-size:13px;cursor:pointer;padding:0;font-family:inherit;}
+.demo-bar a:hover,.demo-bar button:hover{text-decoration:underline;}
+.demo-accounts{margin:4px 0 18px;padding:14px;border-radius:12px;background:#f5f6ff;border:1px solid #e1e3fb;text-align:left;}
+.demo-accounts p{font-size:13px;color:#555;margin-bottom:10px;}
+.demo-accounts .row{display:flex;gap:10px;}
+.auth-box .demo-accounts button{margin:0;padding:10px;font-size:14px;flex:1;}
+.auth-box .demo-accounts button.alt{background:#1a1a2e;}
+.demo-accounts small{display:block;margin-top:8px;color:#888;font-size:12px;}
+/* do not paint empty required fields red before the user types */
+.auth-box input:invalid:placeholder-shown,.marks-form input:invalid:placeholder-shown{border-color:#eee;}
+.marks-form input[type=date]:invalid{border-color:#eee;}
+.nav-right button.pdf-btn{border:none;cursor:pointer;font-size:14px;font-family:inherit;}
+.nav-right a,.nav-right button{white-space:nowrap;}
+.chat-note{font-size:11px;color:#888;padding:0 12px 8px;}
+@media(max-width:768px){
+  .navbar{flex-wrap:wrap;gap:10px;padding:14px 16px;}
+  .nav-right{flex-wrap:wrap;gap:10px;}
+  .dash-container{padding:18px 16px;}
+  .auth-box{width:100%;max-width:420px;padding:32px 22px;}
+}

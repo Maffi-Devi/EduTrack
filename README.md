@@ -6,7 +6,8 @@
 
 <p><img src="docs/demo.gif" alt="EduTrack: student login, dashboard, charts, recommendations and EduBot" width="880"></p>
 
-[![Live demo](https://img.shields.io/badge/Live%20demo-maffi.pythonanywhere.com-16a34a?style=for-the-badge)](https://maffi.pythonanywhere.com/)
+[![Live app](https://img.shields.io/badge/Live%20app-maffi.pythonanywhere.com-16a34a?style=for-the-badge)](https://maffi.pythonanywhere.com/)
+[![Browser demo](https://img.shields.io/badge/Try%20the%20demo-GitHub%20Pages-4e54c8?style=for-the-badge&logo=githubpages&logoColor=white)](https://maffi-devi.github.io/EduTrack/)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
@@ -102,6 +103,10 @@ python app.py
 Open http://127.0.0.1:5000. An `admin` account is created on first start with `ADMIN_PASSWORD`.
 
 Hosting steps for PythonAnywhere and Render are in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
+## Browser demo
+
+A static version of EduTrack runs on GitHub Pages: **[maffi-devi.github.io/EduTrack](https://maffi-devi.github.io/EduTrack/)**. It has the same screens and the same grade, GPA and target rules as the Flask app, with sample students and one-click demo logins (student and admin). Data is kept in the visitor's browser (localStorage) instead of SQLite, the PDF report is built in the browser, and EduBot uses its offline answers. The code is in [`docs/`](docs).
 
 ## Roadmap
 
