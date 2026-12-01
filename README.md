@@ -4,7 +4,7 @@
 
 **Student performance dashboard with marks, GPA, targets, PDF reports and an AI study assistant**
 
-<img src="docs/demo.gif" alt="EduTrack: student login, dashboard, charts, recommendations and EduBot" width="880">
+<p><img<img src="docs/demo.gif" alt="EduTrack: student login, dashboard, charts, recommendations and EduBot" width="880"></p>
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-maffi.pythonanywhere.com-16a34a?style=for-the-badge)](https://maffi.pythonanywhere.com/)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
