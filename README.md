@@ -4,13 +4,13 @@
 
 **Student performance dashboard with marks, GPA, targets, PDF reports and an AI study assistant**
 
+<img src="docs/demo.gif" alt="EduTrack: student login, dashboard, charts, recommendations and EduBot" width="880">
+
 [![Live demo](https://img.shields.io/badge/Live%20demo-maffi.pythonanywhere.com-16a34a?style=for-the-badge)](https://maffi.pythonanywhere.com/)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 [![Groq](https://img.shields.io/badge/AI-Groq-f55036?style=for-the-badge)](https://groq.com/)
-
-<img src="docs/demo.gif" alt="EduTrack: student login, dashboard, charts, recommendations and EduBot" width="860">
 
 </div>
 
@@ -34,7 +34,7 @@ I teach programming at a computer institute, and students rarely know which subj
 - Semester-wise summary and top performers
 - Searchable list of students, a detail page and PDF report for each
 
-<img src="docs/admin-panel.png" alt="EduTrack admin panel" width="860">
+<p align="center"><img src="docs/admin-panel.png" alt="EduTrack admin panel" width="880"></p>
 
 *Screenshots use a demo student created on a local copy, not real student data.*
 
